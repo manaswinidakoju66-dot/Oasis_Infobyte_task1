@@ -12,7 +12,7 @@ To analyze the dataset, clean it, explore key patterns, and extract meaningful i
 -Created simple visualizations to understand trends
 
 **Tools Used**
-Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn
+Python, google colab, Pandas, NumPy, Matplotlib, Seaborn
 
 **Outcome**
 A clean dataset and a set of insights/visualizations that summarize the main patterns and support data understanding.
